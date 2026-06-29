@@ -1,0 +1,28 @@
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>¿Quieres ser mi novia?</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page" id="page">
+    <h1 class="title">¿Quieres ser mi novia?</h1>
+
+    <div class="button-area" id="buttonArea" aria-hidden="false">
+      <button id="yesBtn" class="btn yes" aria-label="Sí">Sí</button>
+      <button id="noBtn" class="btn no" aria-label="No">No</button>
+    </div>
+  </main>
+
+  <div id="overlay" class="overlay" role="dialog" aria-hidden="true">
+    <div class="overlay-content" role="document">
+      <div id="flowerContainer" class="flower-container" aria-hidden="true"></div>
+      <h2 id="celebrationMsg" class="celebration-msg">¡Ya sabía que querías estar conmigo! 🎉 </h2>
+      <button id="closeBtn" class="close-btn" aria-label="Cerrar celebración">Cerrar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
